@@ -22,7 +22,8 @@ for (let i =0 ; i < word.length; i++) {
 return result;
 } 
 
-#2
+# 2
+
 Answer : Array
 
 
