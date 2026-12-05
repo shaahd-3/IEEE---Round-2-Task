@@ -1,6 +1,6 @@
- IEEE Round 2 Task
+ 
 
-# 1. JavaScript Function
+ JavaScript 
 
 
  function repeatLetters (word, number) {
