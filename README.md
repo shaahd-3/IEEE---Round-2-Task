@@ -1,10 +1,6 @@
 IEEE Round 2 Task
 
-## 2 
-
-Answer : Array
-
-### 3
+### 3 DataBase
 
 - **The client:** Google Chrome
 - **The server:** Google web server
