@@ -6,12 +6,11 @@ Answer : Array
 
 ### 3
 
--**The client :** Google Chrome
--**The server :** Google web server
--**The end-user :** Me
-
-**HTTP Method :** Get
-**HTTP Status Code :** 200 OK
+- **The client:** Google Chrome
+- **The server:** Google web server
+- **The end-user:** Me
+- **HTTP Method:** Get
+- **HTTP Status Code:** 200 OK
 
 
 ####4. SQL Query
