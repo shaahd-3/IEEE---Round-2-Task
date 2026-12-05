@@ -1,4 +1,3 @@
-IEEE Round 2 Task 
 
  Programming
 # 1
@@ -21,6 +20,7 @@ for (let i =0 ; i < word.length; i++) {
  }
 return result;
 } 
+
 
 # 2
 
