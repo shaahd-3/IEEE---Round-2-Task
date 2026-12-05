@@ -1,7 +1,7 @@
  
 
- JavaScript 
-
+ Programming
+# 1
 
  function repeatLetters (word, number) {
  
@@ -22,6 +22,7 @@ for (let i =0 ; i < word.length; i++) {
 return result;
 } 
 
-
+#2
+Answer : Array
 
 
