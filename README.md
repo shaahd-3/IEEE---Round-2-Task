@@ -1,6 +1,6 @@
 IEEE Round 2 Task
 
-### 3 DataBase
+### 3 HTTP & Network
 
 - **The client:** Google Chrome
 - **The server:** Google web server
@@ -9,7 +9,7 @@ IEEE Round 2 Task
 - **HTTP Status Code:** 200 OK
 
 
-####4. SQL Query
+#### 4 Database
 
 ```sql
 Select name, city
